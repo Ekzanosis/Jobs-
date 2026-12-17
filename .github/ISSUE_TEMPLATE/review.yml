@@ -1,0 +1,19 @@
+name: "На вечерний разбор"
+description: "Сравнить варианты перед решением владельца"
+labels: ["На анализ"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: "Какое решение нужно принять?"
+      placeholder: "Один вопрос и пример ситуации в игре"
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: "Варианты и сомнения"
+  - type: textarea
+    id: links
+    attributes:
+      label: "Связанные темы, разделы или решения"

@@ -1,6 +1,8 @@
 # Что ещё предстоит решить
 
-[К оглавлению](README.md)
+[К оглавлению](README.md) · [Журнал решений](DECISIONS_LOG.md)
+
+Обсуждения и актуальные статусы ведём в [Issues](https://github.com/Ekzanosis/Jobs-/issues). Первые темы — [ремонт](https://github.com/Ekzanosis/Jobs-/issues/1), [выгода освобождения](https://github.com/Ekzanosis/Jobs-/issues/2), [время в квестах](https://github.com/Ekzanosis/Jobs-/issues/3) и [радиоэфир](https://github.com/Ekzanosis/Jobs-/issues/4).
 
 ## Вопросы для первого прототипа
 

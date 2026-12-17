@@ -1,0 +1,16 @@
+name: "Идея с телефона"
+description: "Записать одну мысль для следующего обсуждения"
+labels: ["Идея"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Что хочется добавить или изменить?"
+      placeholder: "Например, после освобождения завода его диспетчер узнаёт пилота по голосу."
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "Что обсудить позже?"
+      placeholder: "Можно оставить пустым."
